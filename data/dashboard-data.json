@@ -426,9 +426,10 @@
       33100
     ],
     "Nickel": [
-      21521,
-      16814,
-      15162
+      21521.1667,
+      16814.0,
+      15162.1667,
+      17153.6
     ],
     "Graphite": [
       1080,
@@ -436,29 +437,34 @@
       1000
     ],
     "Copper": [
-      8490,
-      9142,
-      9947
+      8490.3333,
+      9142.0,
+      9947.4167,
+      13538.9
     ],
     "Aluminium": [
-      2256,
-      2419,
-      2632
+      2255.75,
+      2419.0833,
+      2631.6667,
+      3304.1
     ],
     "Lead": [
-      2136,
-      2069,
-      1962
+      2135.75,
+      2069.4167,
+      1962.25,
+      1908.7
     ],
     "Tin": [
-      25938,
-      30066,
-      34059
+      25938.1667,
+      30066.3333,
+      34058.8333,
+      51472.6
     ],
     "Zinc": [
-      2653,
-      2776,
-      2868
+      2652.75,
+      2775.75,
+      2867.5833,
+      3541.7
     ]
   },
   "priceYears": [
@@ -469,15 +475,15 @@
   "priceNotes": {
     "Lithium": "USGS MCS 2026: battery-grade lithium carbonate annual average price, USD/t. 2025 is an estimate. This is not a daily spot quote or India-delivered price.",
     "Cobalt": "USGS MCS 2026: LME cash cobalt metal annual average; original USD/lb values converted to USD/t and rounded. Not cobalt sulphate/hydroxide or battery-grade chemical pricing.",
-    "Nickel": "World Bank Pink Sheet LME nickel cathode benchmark, USD/t; global metal benchmark, not nickel sulphate or India import unit value.",
+    "Nickel": "World Bank Pink Sheet 'Nickel' — LME high-grade nickel cathodes; global benchmark. Annual mean of available monthly observations, nominal USD per metric tonne. Latest calendar year is year-to-date if not all 12 months are published. This is a global benchmark, not an India import unit value or battery-grade chemical quote.",
     "Graphite": "USGS MCS 2026: natural crystalline flake graphite U.S. import unit value at foreign ports, USD/t. Not a global benchmark, not synthetic graphite, and not a battery-grade quote.",
-    "Copper": "World Bank Pink Sheet LME grade A copper cathodes/wire bars, USD/t; global benchmark.",
-    "Aluminium": "World Bank Pink Sheet LME primary aluminum ingot benchmark, USD/t; global benchmark.",
-    "Lead": "World Bank Pink Sheet LME refined lead benchmark, USD/t; global benchmark.",
-    "Tin": "World Bank Pink Sheet LME refined tin benchmark, USD/t; global benchmark.",
-    "Zinc": "World Bank Pink Sheet LME refined zinc benchmark, USD/t; global benchmark."
+    "Copper": "World Bank Pink Sheet 'Copper' — LME grade A copper cathodes/wire bars; global benchmark. Annual mean of available monthly observations, nominal USD per metric tonne. Latest calendar year is year-to-date if not all 12 months are published. This is a global benchmark, not an India import unit value or battery-grade chemical quote.",
+    "Aluminium": "World Bank Pink Sheet 'Aluminum' — LME high-grade primary aluminum ingot; global benchmark. Annual mean of available monthly observations, nominal USD per metric tonne. Latest calendar year is year-to-date if not all 12 months are published. This is a global benchmark, not an India import unit value or battery-grade chemical quote.",
+    "Lead": "World Bank Pink Sheet 'Lead' — LME refined lead; global benchmark. Annual mean of available monthly observations, nominal USD per metric tonne. Latest calendar year is year-to-date if not all 12 months are published. This is a global benchmark, not an India import unit value or battery-grade chemical quote.",
+    "Tin": "World Bank Pink Sheet 'Tin' — LME refined tin; global benchmark. Annual mean of available monthly observations, nominal USD per metric tonne. Latest calendar year is year-to-date if not all 12 months are published. This is a global benchmark, not an India import unit value or battery-grade chemical quote.",
+    "Zinc": "World Bank Pink Sheet 'Zinc' — LME refined zinc; global benchmark. Annual mean of available monthly observations, nominal USD per metric tonne. Latest calendar year is year-to-date if not all 12 months are published. This is a global benchmark, not an India import unit value or battery-grade chemical quote."
   },
-  "dataAsOf": "Trade profile: FY2025 IEEFA/UN Comtrade snapshot; price series: USGS MCS 2026 snapshot plus World Bank Pink Sheet benchmark series awaiting first automated refresh",
+  "dataAsOf": "World Bank Pink Sheet through 2026M10; other annual source snapshots identified separately",
   "priceYearsByMaterial": {
     "Lithium": [
       2023,
@@ -492,7 +498,8 @@
     "Nickel": [
       2023,
       2024,
-      2025
+      2025,
+      2026
     ],
     "Graphite": [
       2023,
@@ -502,27 +509,32 @@
     "Copper": [
       2023,
       2024,
-      2025
+      2025,
+      2026
     ],
     "Aluminium": [
       2023,
       2024,
-      2025
+      2025,
+      2026
     ],
     "Lead": [
       2023,
       2024,
-      2025
+      2025,
+      2026
     ],
     "Tin": [
       2023,
       2024,
-      2025
+      2025,
+      2026
     ],
     "Zinc": [
       2023,
       2024,
-      2025
+      2025,
+      2026
     ]
   },
   "priceSourceByMaterial": {
@@ -555,51 +567,81 @@
     },
     "Copper": {
       "provider": "World Bank Pink Sheet",
-      "series": "Copper (LME), grade A cathodes/wire bars",
+      "series": "Copper",
+      "description": "LME grade A copper cathodes/wire bars; global benchmark",
       "unit": "USD per metric tonne",
+      "workbook": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "frequency": "monthly; calendar-year mean of available months",
       "automatic": true,
-      "status": "waiting for first successful automated workbook refresh",
-      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+      "status": "updated from official monthly workbook",
+      "latestMonth": "2026M10",
+      "latestYearIsYTD": true,
+      "checkedAt": "2026-11-30T14:28:36.199154+00:00"
     },
     "Nickel": {
       "provider": "World Bank Pink Sheet",
-      "series": "Nickel (LME), high-grade cathodes",
+      "series": "Nickel",
+      "description": "LME high-grade nickel cathodes; global benchmark",
       "unit": "USD per metric tonne",
+      "workbook": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "frequency": "monthly; calendar-year mean of available months",
       "automatic": true,
-      "status": "waiting for first successful automated workbook refresh",
-      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+      "status": "updated from official monthly workbook",
+      "latestMonth": "2026M10",
+      "latestYearIsYTD": true,
+      "checkedAt": "2026-11-30T14:28:36.199612+00:00"
     },
     "Aluminium": {
       "provider": "World Bank Pink Sheet",
-      "series": "Aluminum (LME), primary ingot, high grade",
+      "series": "Aluminum",
+      "description": "LME high-grade primary aluminum ingot; global benchmark",
       "unit": "USD per metric tonne",
+      "workbook": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "frequency": "monthly; calendar-year mean of available months",
       "automatic": true,
-      "status": "waiting for first successful automated workbook refresh",
-      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+      "status": "updated from official monthly workbook",
+      "latestMonth": "2026M10",
+      "latestYearIsYTD": true,
+      "checkedAt": "2026-11-30T14:28:36.199975+00:00"
     },
     "Lead": {
       "provider": "World Bank Pink Sheet",
-      "series": "Lead (LME), refined",
+      "series": "Lead",
+      "description": "LME refined lead; global benchmark",
       "unit": "USD per metric tonne",
+      "workbook": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "frequency": "monthly; calendar-year mean of available months",
       "automatic": true,
-      "status": "waiting for first successful automated workbook refresh",
-      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+      "status": "updated from official monthly workbook",
+      "latestMonth": "2026M10",
+      "latestYearIsYTD": true,
+      "checkedAt": "2026-11-30T14:28:36.200386+00:00"
     },
     "Tin": {
       "provider": "World Bank Pink Sheet",
-      "series": "Tin (LME), refined",
+      "series": "Tin",
+      "description": "LME refined tin; global benchmark",
       "unit": "USD per metric tonne",
+      "workbook": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "frequency": "monthly; calendar-year mean of available months",
       "automatic": true,
-      "status": "waiting for first successful automated workbook refresh",
-      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+      "status": "updated from official monthly workbook",
+      "latestMonth": "2026M10",
+      "latestYearIsYTD": true,
+      "checkedAt": "2026-11-30T14:28:36.200748+00:00"
     },
     "Zinc": {
       "provider": "World Bank Pink Sheet",
-      "series": "Zinc (LME), refined",
+      "series": "Zinc",
+      "description": "LME refined zinc; global benchmark",
       "unit": "USD per metric tonne",
+      "workbook": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "frequency": "monthly; calendar-year mean of available months",
       "automatic": true,
-      "status": "waiting for first successful automated workbook refresh",
-      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+      "status": "updated from official monthly workbook",
+      "latestMonth": "2026M10",
+      "latestYearIsYTD": true,
+      "checkedAt": "2026-11-30T14:28:36.201107+00:00"
     }
   },
   "indiaImportUnitValues": {
@@ -609,7 +651,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "copper_ore": {
       "product": "Copper ores & concentrates",
@@ -617,7 +659,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "copper_oxide": {
       "product": "Copper oxides & hydroxides",
@@ -625,7 +667,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "copper_cathode": {
       "product": "Copper cathodes",
@@ -633,7 +675,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "natural_graphite": {
       "product": "Natural graphite",
@@ -641,7 +683,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "synthetic_graphite": {
       "product": "Synthetic graphite",
@@ -649,7 +691,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "lithium_carbonate": {
       "product": "Lithium carbonate",
@@ -657,7 +699,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "lithium_oxide": {
       "product": "Lithium oxide & hydroxide",
@@ -665,7 +707,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "nickel_oxide": {
       "product": "Nickel oxides & hydroxides",
@@ -673,7 +715,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     },
     "nickel_sulphate": {
       "product": "Nickel sulphates",
@@ -681,7 +723,7 @@
       "observations": [],
       "source": "UN Comtrade public preview API",
       "unit": "USD per metric tonne",
-      "status": "not yet refreshed by GitHub Actions"
+      "status": "retained prior data or unavailable; no usable new Comtrade weight/value"
     }
   },
   "indiaTradeUpdateStatus": {
@@ -699,12 +741,44 @@
       "nickel_oxide",
       "nickel_sulphate"
     ],
-    "calendarYearsChecked": [],
-    "note": "Calendar-year import value/net-weight unit values; not FY data, not market quotes, not battery-grade prices."
+    "calendarYearsChecked": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "checkedAt": "2026-11-30T14:32:09.887343+00:00",
+    "errors": [],
+    "note": "Calendar-year imports (not India's FY). Unit value = reported trade value / reported net weight; USD/t. Not a market quote, delivered price, or battery-grade price. Public preview is limited and may not return complete records."
   },
   "tradeSnapshotStatus": {
     "provider": "IEEFA analysis of UN Comtrade, FY2025 (India FY 2024-25)",
     "status": "research snapshot; supplier shares and trade profile are not refreshed automatically by the World Bank workflow",
     "sourceUrl": "https://ieefa.org/sites/default/files/2026-04/India%E2%80%99s%20critical%20mineral%20imports%20in%202025%20and%20a%20shift%20towards%20supply%20diversification_0.pdf"
-  }
+  },
+  "worldBankSourceUrl": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+  "worldBankUpdatedAt": "2026M10",
+  "worldBankUpdateStatus": {
+    "updatedMaterials": [
+      "Copper",
+      "Nickel",
+      "Aluminium",
+      "Lead",
+      "Tin",
+      "Zinc"
+    ],
+    "retainedSnapshotMaterials": [],
+    "matchedSeries": {
+      "Copper": "Copper",
+      "Nickel": "Nickel",
+      "Aluminium": "Aluminum",
+      "Lead": "Lead",
+      "Tin": "Tin",
+      "Zinc": "Zinc"
+    },
+    "latestMonth": "2026M10",
+    "checkedAt": "2026-11-30T14:28:36.201158+00:00",
+    "message": "Only exact approved Pink Sheet benchmark series are updated. Other material price snapshots are retained with source/status metadata."
+  },
+  "indiaTradeSourceUrl": "https://comtradeapi.un.org/en/api-docs"
 }
