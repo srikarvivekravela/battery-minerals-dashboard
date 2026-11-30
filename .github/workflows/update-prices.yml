@@ -1,0 +1,40 @@
+name: Update commodity benchmarks and India import unit values
+
+on:
+  schedule:
+    - cron: "17 6 * * 1" # Every Monday at 06:17 UTC; monthly source changes are picked up automatically
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out dashboard
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install updater dependencies
+        run: pip install pandas openpyxl requests beautifulsoup4
+      - name: Download and process latest World Bank Pink Sheet
+        run: python scripts/update_world_bank.py
+        continue-on-error: true
+      - name: Update India import unit values from UN Comtrade
+        run: python scripts/update_un_comtrade.py
+      - name: Build dashboard data feed
+        run: python scripts/build_dashboard_data.py
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/dashboard-data.json data.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Refresh commodity benchmark and import unit-value data"
+            git push
+          fi

@@ -1,0 +1,710 @@
+{
+  "products": [
+    {
+      "key": "cobalt_oxide",
+      "mineral": "Cobalt",
+      "product": "Cobalt oxides & hydroxides",
+      "hs": "282200",
+      "value_m": 10.0,
+      "tonnes": 751,
+      "yoy": 30.63,
+      "unit": "tonnes",
+      "note": "FY2025 trade value is reported rounded to USD 10 million; volume is 751 tonnes.",
+      "risk": "Finland is the largest direct supplier; mining is concentrated in the DRC and refining in China."
+    },
+    {
+      "key": "copper_ore",
+      "mineral": "Copper",
+      "product": "Copper ores & concentrates",
+      "hs": "260300",
+      "value_m": 3800.0,
+      "tonnes": 2300000,
+      "yoy": 129.8,
+      "unit": "tonnes",
+      "note": "Major input for copper smelting/refining and wider electrification; not a battery-active material itself.",
+      "risk": "Tanzania became the leading partner in FY2025; supply and logistics are exposed to changing trade routes."
+    },
+    {
+      "key": "copper_oxide",
+      "mineral": "Copper",
+      "product": "Copper oxides & hydroxides",
+      "hs": "282550",
+      "value_m": 4.0,
+      "tonnes": 378,
+      "yoy": 10.8,
+      "unit": "tonnes",
+      "note": "Small-volume processed copper compound category.",
+      "risk": "Norway dominates direct imports; single-supplier exposure is high."
+    },
+    {
+      "key": "copper_cathode",
+      "mineral": "Copper",
+      "product": "Copper cathodes",
+      "hs": "740311",
+      "value_m": 2300.0,
+      "tonnes": 240000,
+      "yoy": -34.12,
+      "unit": "tonnes",
+      "note": "Refined copper product used broadly in electrical infrastructure, wiring and equipment.",
+      "risk": "Japan supplies most FY2025 imports; high concentration in one refined-product supplier."
+    },
+    {
+      "key": "natural_graphite",
+      "mineral": "Graphite",
+      "product": "Natural graphite",
+      "hs": "250410",
+      "value_m": 40.0,
+      "tonnes": 60000,
+      "yoy": 11.07,
+      "unit": "tonnes",
+      "note": "Natural graphite category used for battery-anode supply chains; not every grade is battery-grade.",
+      "risk": "African suppliers lead direct imports, while upstream processing and anode manufacturing remain highly concentrated in China."
+    },
+    {
+      "key": "synthetic_graphite",
+      "mineral": "Graphite",
+      "product": "Synthetic graphite",
+      "hs": "380110",
+      "value_m": 58.0,
+      "tonnes": 57000,
+      "yoy": 3.69,
+      "unit": "tonnes",
+      "note": "Artificial graphite trade category; industrial uses may also be included in HS classification.",
+      "risk": "China supplies over 91% of FY2025 imports; very high single-country concentration."
+    },
+    {
+      "key": "lithium_carbonate",
+      "mineral": "Lithium",
+      "product": "Lithium carbonate",
+      "hs": "283691",
+      "value_m": 12.0,
+      "tonnes": 1000,
+      "yoy": -12.16,
+      "unit": "tonnes",
+      "note": "Import value reportedly fell about 50% year-on-year while volume fell 12.16%, consistent with lower prices.",
+      "risk": "Ireland and the Netherlands/Belgium may function as trade hubs rather than mine-origin suppliers."
+    },
+    {
+      "key": "lithium_oxide",
+      "mineral": "Lithium",
+      "product": "Lithium oxide & hydroxide",
+      "hs": "282520",
+      "value_m": null,
+      "tonnes": 2000,
+      "yoy": 75.19,
+      "unit": "tonnes",
+      "note": "The report provides FY2025 volume and partner shares in the accessible summary, but no comparable value figure in that source excerpt.",
+      "risk": "Chile and China are the two leading direct suppliers; check upstream mine origin separately."
+    },
+    {
+      "key": "nickel_oxide",
+      "mineral": "Nickel",
+      "product": "Nickel oxides & hydroxides",
+      "hs": "282540",
+      "value_m": 18.0,
+      "tonnes": 3700,
+      "yoy": -40.02,
+      "unit": "tonnes",
+      "note": "Processed nickel compound category associated with some rechargeable battery cathodes.",
+      "risk": "Australia dominates direct supply, with Indonesia and the Philippines also relevant to upstream nickel."
+    },
+    {
+      "key": "nickel_sulphate",
+      "mineral": "Nickel",
+      "product": "Nickel sulphates",
+      "hs": "283324",
+      "value_m": 8.0,
+      "tonnes": 2000,
+      "yoy": 29.94,
+      "unit": "tonnes",
+      "note": "Processed nickel salt used in battery-material supply chains and other chemical applications.",
+      "risk": "Belgium is the major direct supplier and is a processing/trading hub; raw material origin can differ."
+    }
+  ],
+  "shares": {
+    "cobalt_oxide": [
+      [
+        "Finland",
+        59.77
+      ],
+      [
+        "Germany",
+        19.61
+      ],
+      [
+        "China",
+        15.36
+      ],
+      [
+        "Belgium",
+        4.29
+      ],
+      [
+        "Morocco",
+        0.13
+      ],
+      [
+        "Rest of world",
+        0.83
+      ]
+    ],
+    "copper_ore": [
+      [
+        "Tanzania",
+        50.34
+      ],
+      [
+        "Chile",
+        23.72
+      ],
+      [
+        "Indonesia",
+        7.11
+      ],
+      [
+        "Peru",
+        6.83
+      ],
+      [
+        "Australia",
+        6.68
+      ],
+      [
+        "Rest of world",
+        5.31
+      ]
+    ],
+    "copper_oxide": [
+      [
+        "Norway",
+        59.91
+      ],
+      [
+        "United States",
+        24.07
+      ],
+      [
+        "China",
+        6.41
+      ],
+      [
+        "Singapore",
+        4.75
+      ],
+      [
+        "Germany",
+        1.38
+      ],
+      [
+        "Rest of world",
+        3.47
+      ]
+    ],
+    "copper_cathode": [
+      [
+        "Japan",
+        73.29
+      ],
+      [
+        "Republic of the Congo",
+        17.32
+      ],
+      [
+        "Democratic Republic of the Congo",
+        6.43
+      ],
+      [
+        "Zambia",
+        2.89
+      ],
+      [
+        "Philippines",
+        0.04
+      ],
+      [
+        "Rest of world",
+        0.03
+      ]
+    ],
+    "natural_graphite": [
+      [
+        "Mozambique",
+        31.04
+      ],
+      [
+        "Madagascar",
+        29.38
+      ],
+      [
+        "China",
+        17.44
+      ],
+      [
+        "Tanzania",
+        14.01
+      ],
+      [
+        "Malaysia",
+        1.84
+      ],
+      [
+        "Rest of world",
+        6.29
+      ]
+    ],
+    "synthetic_graphite": [
+      [
+        "China",
+        91.26
+      ],
+      [
+        "Malaysia",
+        1.78
+      ],
+      [
+        "South Africa",
+        1.78
+      ],
+      [
+        "Japan",
+        0.84
+      ],
+      [
+        "Germany",
+        0.79
+      ],
+      [
+        "Rest of world",
+        3.54
+      ]
+    ],
+    "lithium_carbonate": [
+      [
+        "Ireland",
+        39.73
+      ],
+      [
+        "Chile",
+        32.04
+      ],
+      [
+        "China",
+        20.12
+      ],
+      [
+        "United States",
+        5.42
+      ],
+      [
+        "Germany",
+        1.58
+      ],
+      [
+        "Rest of world",
+        1.11
+      ]
+    ],
+    "lithium_oxide": [
+      [
+        "Chile",
+        41.53
+      ],
+      [
+        "China",
+        38.31
+      ],
+      [
+        "Other suppliers (residual)",
+        20.16
+      ]
+    ],
+    "nickel_oxide": [
+      [
+        "Australia",
+        64.69
+      ],
+      [
+        "Indonesia",
+        11.45
+      ],
+      [
+        "Philippines",
+        5.15
+      ],
+      [
+        "China",
+        4.17
+      ],
+      [
+        "Sweden",
+        3.69
+      ],
+      [
+        "Rest of world",
+        10.84
+      ]
+    ],
+    "nickel_sulphate": [
+      [
+        "Belgium",
+        65.27
+      ],
+      [
+        "Japan",
+        7.41
+      ],
+      [
+        "South Africa",
+        6.11
+      ],
+      [
+        "Finland",
+        4.87
+      ],
+      [
+        "South Korea",
+        4.06
+      ],
+      [
+        "Rest of world",
+        12.28
+      ]
+    ]
+  },
+  "cobaltHistory": [
+    [
+      2019,
+      7.5,
+      130
+    ],
+    [
+      2020,
+      7.6,
+      305
+    ],
+    [
+      2021,
+      5.5,
+      225
+    ],
+    [
+      2022,
+      8.1,
+      255
+    ],
+    [
+      2023,
+      15.7,
+      740
+    ],
+    [
+      2024,
+      11.5,
+      575
+    ],
+    [
+      2025,
+      10.0,
+      751
+    ]
+  ],
+  "sourcePdf": "https://ieefa.org/sites/default/files/2026-04/India%E2%80%99s%20critical%20mineral%20imports%20in%202025%20and%20a%20shift%20towards%20supply%20diversification_0.pdf",
+  "sourceLanding": "https://ieefa.org/resources/indias-critical-mineral-imports-2025-and-shift-towards-supply-diversification",
+  "sourceNiti": "https://www.niti.gov.in/node/2426",
+  "sourceTradeStat": "https://tradestat.commerce.gov.in/meidb/commoditywise_import",
+  "sourceWB": "https://www.worldbank.org/en/research/commodity-markets",
+  "sourceHS": "https://ieefa.org/sites/default/files/2024-10/India%27s%20Hunt%20for%20Critical%20Minerals.pdf",
+  "priceHistory": {
+    "Lithium": [
+      39000,
+      11800,
+      9000
+    ],
+    "Cobalt": [
+      34100,
+      26100,
+      33100
+    ],
+    "Nickel": [
+      21521,
+      16814,
+      15162
+    ],
+    "Graphite": [
+      1080,
+      1050,
+      1000
+    ],
+    "Copper": [
+      8490,
+      9142,
+      9947
+    ],
+    "Aluminium": [
+      2256,
+      2419,
+      2632
+    ],
+    "Lead": [
+      2136,
+      2069,
+      1962
+    ],
+    "Tin": [
+      25938,
+      30066,
+      34059
+    ],
+    "Zinc": [
+      2653,
+      2776,
+      2868
+    ]
+  },
+  "priceYears": [
+    2023,
+    2024,
+    2025
+  ],
+  "priceNotes": {
+    "Lithium": "USGS MCS 2026: battery-grade lithium carbonate annual average price, USD/t. 2025 is an estimate. This is not a daily spot quote or India-delivered price.",
+    "Cobalt": "USGS MCS 2026: LME cash cobalt metal annual average; original USD/lb values converted to USD/t and rounded. Not cobalt sulphate/hydroxide or battery-grade chemical pricing.",
+    "Nickel": "World Bank Pink Sheet LME nickel cathode benchmark, USD/t; global metal benchmark, not nickel sulphate or India import unit value.",
+    "Graphite": "USGS MCS 2026: natural crystalline flake graphite U.S. import unit value at foreign ports, USD/t. Not a global benchmark, not synthetic graphite, and not a battery-grade quote.",
+    "Copper": "World Bank Pink Sheet LME grade A copper cathodes/wire bars, USD/t; global benchmark.",
+    "Aluminium": "World Bank Pink Sheet LME primary aluminum ingot benchmark, USD/t; global benchmark.",
+    "Lead": "World Bank Pink Sheet LME refined lead benchmark, USD/t; global benchmark.",
+    "Tin": "World Bank Pink Sheet LME refined tin benchmark, USD/t; global benchmark.",
+    "Zinc": "World Bank Pink Sheet LME refined zinc benchmark, USD/t; global benchmark."
+  },
+  "dataAsOf": "Trade profile: FY2025 IEEFA/UN Comtrade snapshot; price series: USGS MCS 2026 snapshot plus World Bank Pink Sheet benchmark series awaiting first automated refresh",
+  "priceYearsByMaterial": {
+    "Lithium": [
+      2023,
+      2024,
+      2025
+    ],
+    "Cobalt": [
+      2023,
+      2024,
+      2025
+    ],
+    "Nickel": [
+      2023,
+      2024,
+      2025
+    ],
+    "Graphite": [
+      2023,
+      2024,
+      2025
+    ],
+    "Copper": [
+      2023,
+      2024,
+      2025
+    ],
+    "Aluminium": [
+      2023,
+      2024,
+      2025
+    ],
+    "Lead": [
+      2023,
+      2024,
+      2025
+    ],
+    "Tin": [
+      2023,
+      2024,
+      2025
+    ],
+    "Zinc": [
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "priceSourceByMaterial": {
+    "Lithium": {
+      "provider": "U.S. Geological Survey (USGS), Mineral Commodity Summaries 2026",
+      "series": "Battery-grade lithium carbonate, annual average price (U.S.); USD/metric tonne",
+      "unit": "USD per metric tonne",
+      "automatic": false,
+      "status": "annual 2026 report snapshot; review when next MCS edition is published",
+      "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "latestYearIsEstimate": true
+    },
+    "Cobalt": {
+      "provider": "USGS, Mineral Commodity Summaries 2026",
+      "series": "Cobalt metal, LME cash annual average; source values in USD/lb converted to USD/metric tonne",
+      "unit": "USD per metric tonne",
+      "automatic": false,
+      "status": "annual 2026 report snapshot; review when next MCS edition is published",
+      "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "latestYearIsEstimate": true
+    },
+    "Graphite": {
+      "provider": "USGS, Mineral Commodity Summaries 2026",
+      "series": "Natural crystalline flake graphite, average unit value of U.S. imports at foreign ports",
+      "unit": "USD per metric tonne",
+      "automatic": false,
+      "status": "annual 2026 report snapshot; customs unit value, not synthetic graphite or a market quote",
+      "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "latestYearIsEstimate": true
+    },
+    "Copper": {
+      "provider": "World Bank Pink Sheet",
+      "series": "Copper (LME), grade A cathodes/wire bars",
+      "unit": "USD per metric tonne",
+      "automatic": true,
+      "status": "waiting for first successful automated workbook refresh",
+      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+    },
+    "Nickel": {
+      "provider": "World Bank Pink Sheet",
+      "series": "Nickel (LME), high-grade cathodes",
+      "unit": "USD per metric tonne",
+      "automatic": true,
+      "status": "waiting for first successful automated workbook refresh",
+      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+    },
+    "Aluminium": {
+      "provider": "World Bank Pink Sheet",
+      "series": "Aluminum (LME), primary ingot, high grade",
+      "unit": "USD per metric tonne",
+      "automatic": true,
+      "status": "waiting for first successful automated workbook refresh",
+      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+    },
+    "Lead": {
+      "provider": "World Bank Pink Sheet",
+      "series": "Lead (LME), refined",
+      "unit": "USD per metric tonne",
+      "automatic": true,
+      "status": "waiting for first successful automated workbook refresh",
+      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+    },
+    "Tin": {
+      "provider": "World Bank Pink Sheet",
+      "series": "Tin (LME), refined",
+      "unit": "USD per metric tonne",
+      "automatic": true,
+      "status": "waiting for first successful automated workbook refresh",
+      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+    },
+    "Zinc": {
+      "provider": "World Bank Pink Sheet",
+      "series": "Zinc (LME), refined",
+      "unit": "USD per metric tonne",
+      "automatic": true,
+      "status": "waiting for first successful automated workbook refresh",
+      "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets"
+    }
+  },
+  "indiaImportUnitValues": {
+    "cobalt_oxide": {
+      "product": "Cobalt oxides & hydroxides",
+      "hs": "282200",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "copper_ore": {
+      "product": "Copper ores & concentrates",
+      "hs": "260300",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "copper_oxide": {
+      "product": "Copper oxides & hydroxides",
+      "hs": "282550",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "copper_cathode": {
+      "product": "Copper cathodes",
+      "hs": "740311",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "natural_graphite": {
+      "product": "Natural graphite",
+      "hs": "250410",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "synthetic_graphite": {
+      "product": "Synthetic graphite",
+      "hs": "380110",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "lithium_carbonate": {
+      "product": "Lithium carbonate",
+      "hs": "283691",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "lithium_oxide": {
+      "product": "Lithium oxide & hydroxide",
+      "hs": "282520",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "nickel_oxide": {
+      "product": "Nickel oxides & hydroxides",
+      "hs": "282540",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    },
+    "nickel_sulphate": {
+      "product": "Nickel sulphates",
+      "hs": "283324",
+      "observations": [],
+      "source": "UN Comtrade public preview API",
+      "unit": "USD per metric tonne",
+      "status": "not yet refreshed by GitHub Actions"
+    }
+  },
+  "indiaTradeUpdateStatus": {
+    "provider": "UN Comtrade public preview API",
+    "updatedProducts": [],
+    "retainedProducts": [
+      "cobalt_oxide",
+      "copper_ore",
+      "copper_oxide",
+      "copper_cathode",
+      "natural_graphite",
+      "synthetic_graphite",
+      "lithium_carbonate",
+      "lithium_oxide",
+      "nickel_oxide",
+      "nickel_sulphate"
+    ],
+    "calendarYearsChecked": [],
+    "note": "Calendar-year import value/net-weight unit values; not FY data, not market quotes, not battery-grade prices."
+  },
+  "tradeSnapshotStatus": {
+    "provider": "IEEFA analysis of UN Comtrade, FY2025 (India FY 2024-25)",
+    "status": "research snapshot; supplier shares and trade profile are not refreshed automatically by the World Bank workflow",
+    "sourceUrl": "https://ieefa.org/sites/default/files/2026-04/India%E2%80%99s%20critical%20mineral%20imports%20in%202025%20and%20a%20shift%20towards%20supply%20diversification_0.pdf"
+  }
+}
