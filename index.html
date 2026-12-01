@@ -154,6 +154,8 @@ function proj(){
    const f=r.f,intercept=f.a+f.b*2023,observed=LATEST[r.k];return `<tr class="${selected===r.p.k?'on':''}"><td>${r.p.n}</td><td>${r.series.n}</td><td>${f0(f.b)}</td><td>${f0(intercept)}</td><td>${f.r2.toFixed(2)}</td>`+[2026,2027,2028].map(y=>{const v=f.a+f.b*y;return `<td>${v>0?'$'+f0(v):'Below zero*'}</td>`}).join('')+`<td>${observed?'$'+f0(observed.v)+' ('+observed.m+')':'Not available'}</td></tr>`;
  }).join('');
 }
+country.onchange=()=>{selectedCountry=country.value;render();proj()};
+$('resetFilters').onclick=()=>{mat.value='all';country.value='all';selectedCountry='all';yr.value='2';$('projMat').value='all';iso=null;render();proj()};
 mat.onchange=()=>{iso=null;render();$('projMat').value=mat.value==='all'?'all':mat.value;proj()};
 yr.onchange=render;$('idx').onchange=proj;$('w26').onchange=proj;$('priceScale').onchange=proj;$('projMat').onchange=()=>{const k=$('projMat').value;if(k!=='all')mat.value=k;else mat.value='all';iso=null;render();proj()};
 $('mode').onclick=()=>{const r=document.documentElement,d=r.dataset.theme==='dark';r.dataset.theme=d?'light':'dark';$('mode').textContent=d?'☾':'☀';render()};
