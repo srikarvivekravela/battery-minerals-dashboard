@@ -576,7 +576,7 @@
       "status": "updated from official monthly workbook",
       "latestMonth": "2026M11",
       "latestYearIsYTD": true,
-      "checkedAt": "2026-12-07T19:41:30.688351+00:00"
+      "checkedAt": "2026-12-15T01:53:08.673768+00:00"
     },
     "Nickel": {
       "provider": "World Bank Pink Sheet",
@@ -589,7 +589,7 @@
       "status": "updated from official monthly workbook",
       "latestMonth": "2026M11",
       "latestYearIsYTD": true,
-      "checkedAt": "2026-12-07T19:41:30.689077+00:00"
+      "checkedAt": "2026-12-15T01:53:08.674463+00:00"
     },
     "Aluminium": {
       "provider": "World Bank Pink Sheet",
@@ -602,7 +602,7 @@
       "status": "updated from official monthly workbook",
       "latestMonth": "2026M11",
       "latestYearIsYTD": true,
-      "checkedAt": "2026-12-07T19:41:30.689718+00:00"
+      "checkedAt": "2026-12-15T01:53:08.675117+00:00"
     },
     "Lead": {
       "provider": "World Bank Pink Sheet",
@@ -615,7 +615,7 @@
       "status": "updated from official monthly workbook",
       "latestMonth": "2026M11",
       "latestYearIsYTD": true,
-      "checkedAt": "2026-12-07T19:41:30.690359+00:00"
+      "checkedAt": "2026-12-15T01:53:08.675748+00:00"
     },
     "Tin": {
       "provider": "World Bank Pink Sheet",
@@ -628,7 +628,7 @@
       "status": "updated from official monthly workbook",
       "latestMonth": "2026M11",
       "latestYearIsYTD": true,
-      "checkedAt": "2026-12-07T19:41:30.690998+00:00"
+      "checkedAt": "2026-12-15T01:53:08.676374+00:00"
     },
     "Zinc": {
       "provider": "World Bank Pink Sheet",
@@ -641,7 +641,7 @@
       "status": "updated from official monthly workbook",
       "latestMonth": "2026M11",
       "latestYearIsYTD": true,
-      "checkedAt": "2026-12-07T19:41:30.691600+00:00"
+      "checkedAt": "2026-12-15T01:53:08.677012+00:00"
     }
   },
   "indiaImportUnitValues": {
@@ -747,7 +747,7 @@
       2024,
       2025
     ],
-    "checkedAt": "2026-12-07T19:44:59.126756+00:00",
+    "checkedAt": "2026-12-15T01:56:34.567176+00:00",
     "errors": [],
     "note": "Calendar-year imports (not India's FY). Unit value = reported trade value / reported net weight; USD/t. Not a market quote, delivered price, or battery-grade price. Public preview is limited and may not return complete records."
   },
@@ -777,7 +777,7 @@
       "Zinc": "Zinc"
     },
     "latestMonth": "2026M11",
-    "checkedAt": "2026-12-07T19:41:30.691687+00:00",
+    "checkedAt": "2026-12-15T01:53:08.677099+00:00",
     "message": "Only exact approved Pink Sheet benchmark series are updated. Other material price snapshots are retained with source/status metadata."
   },
   "indiaTradeSourceUrl": "https://comtradeapi.un.org/en/api-docs"
